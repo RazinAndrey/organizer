@@ -1,0 +1,9 @@
+<p>
+  <i class="material-icons" (click)="go(-1)">arrow_left</i>
+
+  @if (date$ | async; as date) {
+    <span> {{ date | moment }} </span>
+  }
+
+  <i class="material-icons" (click)="go(1)">arrow_right</i>
+</p>

@@ -1,0 +1,28 @@
+table {
+  width: 100%;
+  margin-bottom: 1rem;
+
+  td,
+  th {
+    border: 1px solid #000;
+    padding: 0.5rem 1rem;
+  }
+
+  td {
+    text-align: center;
+    transition: all 0.2s;
+
+    &.disabled {
+      opacity: 50%;
+    }
+
+    &:hover {
+      background: #eee;
+      cursor: pointer;
+    }
+  }
+}
+
+table th {
+  background: lightblue;
+}

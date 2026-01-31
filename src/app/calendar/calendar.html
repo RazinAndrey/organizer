@@ -1,0 +1,27 @@
+<table>
+  <thead>
+    <tr>
+      <th>Sun</th>
+      <th>Mon</th>
+      <th>Tue</th>
+      <th>Wen</th>
+      <th>Thu</th>
+      <th>Fri</th>
+      <th>Sat</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    @for (week of calendar; track $index) {
+      <tr>
+        @for (day of week.days; track $index) {
+          <td [class.disabled]="day.disabled">
+            <span [class.selected]="day.selected">
+              {{ day.value | moment: 'ddd DD' }}
+            </span>
+          </td>
+        }
+      </tr>
+    }
+  </tbody>
+</table>
