@@ -1,6 +1,7 @@
 table {
   width: 100%;
   margin-bottom: 1rem;
+  border-collapse: collapse;
 
   td,
   th {
@@ -20,6 +21,15 @@ table {
       background: #eee;
       cursor: pointer;
     }
+  }
+
+  .active {
+    color: var(--primary-color);
+    font-weight: bold;
+  }
+
+  .selected {
+    color: blue;
   }
 }
 

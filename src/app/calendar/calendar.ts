@@ -38,8 +38,8 @@ export class Calendar implements OnInit {
     // startOf - нужен, чтоб момент переключился на начало месяца, недели (endOf наоброт)
 
     // границы для недели
-    const startDay = now.clone().startOf('month').startOf('week');
-    const endDay = now.clone().endOf('month').startOf('week');
+    const startDay = now.clone().startOf('month').startOf('isoWeek');
+    const endDay = now.clone().endOf('month').startOf('isoWeek');
 
     // переменная, чтоб трекать цикл
     const date = startDay.clone().subtract(1, 'day'); // subtract вычитает 1 день
@@ -73,5 +73,9 @@ export class Calendar implements OnInit {
     }
 
     this.calendar = calendar;
+  }
+
+  selectDay(day: moment.Moment): void {
+    this.dateService.changeDate(day);
   }
 }
