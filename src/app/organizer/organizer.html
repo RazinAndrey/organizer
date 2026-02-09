@@ -1,9 +1,9 @@
 <section>
-  <!-- @if (date) {
+  @if (date(); as date) {
     <header>
       Organizer: <strong>{{ date | moment: 'DD.MM.YYYY' }}</strong>
     </header>
-  } -->
+  }
 
   <main>
     @if (tasks() && tasks().length) {
